@@ -1,17 +1,28 @@
 {
   "expo": {
-    "name": "warcraft-mobile",
-    "slug": "warcraft-mobile",
+    "name": "Ironvale",
+    "slug": "ironvale-mobile",
     "version": "1.0.0",
-    "orientation": "portrait",
+    "orientation": "landscape",
     "icon": "./assets/icon.png",
-    "userInterfaceStyle": "light",
+    "userInterfaceStyle": "dark",
     "ios": {
-      "supportsTablet": true
+      "icon": {
+        "light": "./assets/icon.png",
+        "dark": "./assets/icon-dark.png",
+        "tinted": "./assets/icon-tinted.png"
+      },
+      "supportsTablet": true,
+      "requireFullScreen": true,
+      "bundleIdentifier": "com.robertslegzdins.ironvale",
+      "appleTeamId": "R2F74VYZ4R",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
     },
     "android": {
       "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
+        "backgroundColor": "#122A8C",
         "foregroundImage": "./assets/android-icon-foreground.png",
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
@@ -20,6 +31,44 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-sqlite",
+      "expo-router",
+      "expo-asset",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 340,
+          "resizeMode": "contain",
+          "backgroundColor": "#0c0a08",
+          "android": {
+            "image": "./assets/splash-android.png",
+            "imageWidth": 288
+          }
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": false,
+          "recordAudioAndroid": false,
+          "enableBackgroundPlayback": false
+        }
+      ]
+    ],
+    "scheme": "ironvale",
+    "backgroundColor": "#0c0a08",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "e8002a27-3b04-4c17-aba2-1ea57a306189"
+      }
     }
   }
 }
